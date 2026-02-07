@@ -1,0 +1,26 @@
+<section class="section-block" style="padding-bottom: 24px;">
+  <div class="page-width">
+    <div class="collection-hero">
+      <h1>{{ section.settings.title }}</h1>
+      <p>{{ section.settings.slogan }}</p>
+      <ul>
+        <li>{{ section.settings.bullet_1 }}</li>
+        <li>{{ section.settings.bullet_2 }}</li>
+        <li>{{ section.settings.bullet_3 }}</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Kit landing header",
+  "settings": [
+    {"type":"text","id":"title","label":"Title","default":"Kit"},
+    {"type":"text","id":"slogan","label":"Slogan","default":"Keep Sanad ready. Thank yourself later."},
+    {"type":"text","id":"bullet_1","label":"Bullet 1","default":"Curated for Lebanese roads."},
+    {"type":"text","id":"bullet_2","label":"Bullet 2","default":"Premium picks. One kit at a time."},
+    {"type":"text","id":"bullet_3","label":"Bullet 3","default":"COD and Whish Money available."}
+  ]
+}
+{% endschema %}

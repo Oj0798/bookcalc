@@ -1,0 +1,19 @@
+{
+  "sections": {
+    "header": {
+      "type": "collection-kit-header",
+      "settings": {
+        "title": "Comfort Kit",
+        "slogan": "Drive cooler. Wait calmer.",
+        "bullet_1": "For hot days, long lines, and city traffic.",
+        "bullet_2": "Clean, premium picks for daily comfort.",
+        "bullet_3": "Checkout with COD or Whish Money."
+      }
+    },
+    "products": {
+      "type": "kit-product-grid",
+      "settings": {}
+    }
+  },
+  "order": ["header", "products"]
+}

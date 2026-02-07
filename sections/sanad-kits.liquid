@@ -1,0 +1,38 @@
+<section class="section-block">
+  <div class="page-width">
+    <h2 class="section-title">{{ section.settings.heading }}</h2>
+    <div class="kits-grid">
+      {% assign emergency_url = section.settings.emergency_collection.url | default: '/collections/emergency-kit' %}
+      {% assign comfort_url = section.settings.comfort_collection.url | default: '/collections/comfort-kit' %}
+      {% assign maintenance_url = section.settings.maintenance_collection.url | default: '/collections/maintenance-kit' %}
+
+      <a class="kit-card" href="{{ emergency_url }}">
+        <h3>Emergency Kit</h3>
+        <p>Traffic-proof essentials. Stay calm, stay moving.</p>
+      </a>
+
+      <a class="kit-card" href="{{ comfort_url }}">
+        <h3>Comfort Kit</h3>
+        <p>Heat, long days, and city waits—handled.</p>
+      </a>
+
+      <a class="kit-card" href="{{ maintenance_url }}">
+        <h3>Maintenance Kit</h3>
+        <p>For potholes, rough roads, and daily wear.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name":"Sanad kits",
+  "settings":[
+    {"type":"text","id":"heading","label":"Heading","default":"Choose your kit"},
+    {"type":"collection","id":"emergency_collection","label":"Emergency collection"},
+    {"type":"collection","id":"comfort_collection","label":"Comfort collection"},
+    {"type":"collection","id":"maintenance_collection","label":"Maintenance collection"}
+  ],
+  "presets":[{"name":"Sanad kits"}]
+}
+{% endschema %}

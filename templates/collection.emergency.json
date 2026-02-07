@@ -1,0 +1,19 @@
+{
+  "sections": {
+    "header": {
+      "type": "collection-kit-header",
+      "settings": {
+        "title": "Emergency Kit",
+        "slogan": "Stay ready when the road surprises you.",
+        "bullet_1": "Built for traffic standstills and rough roads.",
+        "bullet_2": "Grab-and-go essentials, curated for Lebanon.",
+        "bullet_3": "Checkout with COD or Whish Money."
+      }
+    },
+    "products": {
+      "type": "kit-product-grid",
+      "settings": {}
+    }
+  },
+  "order": ["header", "products"]
+}

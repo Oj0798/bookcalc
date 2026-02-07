@@ -1,0 +1,19 @@
+{
+  "sections": {
+    "header": {
+      "type": "collection-kit-header",
+      "settings": {
+        "title": "Maintenance Kit",
+        "slogan": "Small upkeep. Big peace of mind.",
+        "bullet_1": "Made for potholes, heat, and everyday wear.",
+        "bullet_2": "Keep your routine smooth on tough roads.",
+        "bullet_3": "Checkout with COD or Whish Money."
+      }
+    },
+    "products": {
+      "type": "kit-product-grid",
+      "settings": {}
+    }
+  },
+  "order": ["header", "products"]
+}

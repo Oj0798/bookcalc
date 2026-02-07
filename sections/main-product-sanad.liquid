@@ -1,0 +1,43 @@
+<section class="section-block">
+  <div class="page-width product-page">
+    <div>
+      {% if product.featured_image %}
+        {{ product.featured_image | image_url: width: 1200 | image_tag: loading: 'lazy', alt: product.title }}
+      {% endif %}
+    </div>
+    <div>
+      <h1>{{ product.title }}</h1>
+      <div class="price">{{ product.price | money }}</div>
+      <div>{{ product.description }}</div>
+
+      {% form 'product', product %}
+        {% if product.has_only_default_variant == false %}
+          <label for="variant">Variant</label>
+          <select id="variant" name="id">
+            {% for variant in product.variants %}
+              <option value="{{ variant.id }}" {% if variant == product.selected_or_first_available_variant %}selected{% endif %}>
+                {{ variant.title }} - {{ variant.price | money }}
+              </option>
+            {% endfor %}
+          </select>
+        {% else %}
+          <input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}">
+        {% endif %}
+
+        <label for="Quantity">Quantity</label>
+        <input id="Quantity" type="number" name="quantity" value="1" min="1">
+
+        <button class="btn" type="submit">Add to cart</button>
+      {% endform %}
+
+      <p class="note">One-time purchase. COD and Whish Money available at checkout.</p>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name":"Main product Sanad",
+  "settings":[]
+}
+{% endschema %}

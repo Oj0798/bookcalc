@@ -1,0 +1,16 @@
+<header class="sanad-header">
+  <div class="page-width sanad-header__inner">
+    <a class="sanad-logo" href="/">{{ shop.name }}</a>
+    <nav class="sanad-nav" aria-label="Main">
+      <a href="{{ routes.collections_url }}">Kits</a>
+      <a href="{{ routes.cart_url }}">Cart</a>
+    </nav>
+  </div>
+</header>
+
+{% schema %}
+{
+  "name": "Header",
+  "settings": []
+}
+{% endschema %}

@@ -1,0 +1,24 @@
+{
+  "sections": {
+    "hero": {
+      "type": "sanad-hero",
+      "settings": {
+        "heading": "Keep Sanad ready. Thank yourself later.",
+        "subheading": "Premium car kits for traffic, heat, bad roads, and long days in Lebanon.",
+        "cta_label": "Explore Kits",
+        "cta_link": "/collections"
+      }
+    },
+    "kits": {
+      "type": "sanad-kits",
+      "settings": {
+        "heading": "Three kits. Clear choices."
+      }
+    },
+    "trust": {
+      "type": "sanad-trust",
+      "settings": {}
+    }
+  },
+  "order": ["hero", "kits", "trust"]
+}

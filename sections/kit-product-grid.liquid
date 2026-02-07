@@ -1,0 +1,32 @@
+<section class="section-block" style="padding-top: 0;">
+  <div class="page-width">
+    <div class="product-grid">
+      {% for product in collection.products %}
+        <article class="product-card">
+          <a href="{{ product.url }}">
+            {% if product.featured_image %}
+              {{ product.featured_image | image_url: width: 800 | image_tag: loading: 'lazy', alt: product.title }}
+            {% endif %}
+          </a>
+          <div class="product-card__body">
+            <a href="{{ product.url }}">{{ product.title }}</a>
+            <div class="price">{{ product.price | money }}</div>
+            {% form 'product', product %}
+              <input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}">
+              <button class="btn" type="submit">Add to cart</button>
+            {% endform %}
+          </div>
+        </article>
+      {% else %}
+        <p>No products yet.</p>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name":"Kit product grid",
+  "settings":[]
+}
+{% endschema %}
